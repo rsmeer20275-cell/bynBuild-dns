@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Family DNS Pro</string>
+    <string name="status_disconnected">غير متصل</string>
+    <string name="action_start">تشغيل الحماية</string>
+    <string name="action_stop">إيقاف الحماية</string>
+    <string name="notification_channel_name">خدمة Family DNS</string>
+</resources>
